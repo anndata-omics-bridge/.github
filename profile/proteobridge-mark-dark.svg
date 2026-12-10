@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="ProteoBridge">
+  <title>ProteoBridge</title>
+  <defs>
+    <!-- light blue ring: solid at the rim, fading to nothing at the centre -->
+    <radialGradient id="fade" cx="100" cy="108" r="75" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7db9f2" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#7db9f2" stop-opacity="0.1"/>
+      <stop offset="0.8" stop-color="#7db9f2" stop-opacity="0.6"/>
+      <stop offset="0.9" stop-color="#7db9f2" stop-opacity="1"/>
+      <stop offset="1" stop-color="#7db9f2" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <circle cx="100" cy="108" r="75" fill="url(#fade)"/>
+  <g stroke="#e6e8eb" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- stay cables: anchored inside the A-frame pylon, ending under the deck -->
+    <path stroke-width="4.2" d="M94.7 34 L16 132 M91.2 46 L34.2 132 M87.7 58 L52 132 M105.3 34 L184 132 M108.8 46 L165.8 132 M112.3 58 L148 132"/>
+    <path stroke-width="11.5" d="M48 194 L100 16 L152 194"/>
+    <path stroke-width="10" d="M10 132 H190"/>
+  </g>
+</svg>

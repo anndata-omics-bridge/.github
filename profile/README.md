@@ -1,3 +1,6 @@
+<img src="proteobridge-mark.svg#gh-light-mode-only" alt="ProteoBridge logo" width="140" align="right">
+<img src="proteobridge-mark-dark.svg#gh-dark-mode-only" alt="ProteoBridge logo" width="140" align="right">
+
 # anndata-omics-bridge
 
 What if you use the same data format when running proteomics, genomics, or metabolomics analyses, and program in Python, R, Rust, or JavaScript?
