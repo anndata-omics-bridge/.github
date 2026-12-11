@@ -49,7 +49,7 @@ The development of APB was further motivated by supporting vendor-specific reade
 | [apb-export-ui](https://github.com/anndata-omics-bridge/apb-export-ui) | Web application for APB Export: upload a vendor table, choose a target, check its quality, download the export; [try it](https://apps-dev.bfabric.org/apb-export/) | [docs](https://anndata-omics-bridge.github.io/apb-export-ui/) |
 | [apb-pmultiqc](https://github.com/anndata-omics-bridge/apb-pmultiqc) | pMultiQC reports from stored APB results through the QPX export | — |
 | [apb-plasma](https://github.com/anndata-omics-bridge/apb-plasma) | Plasma MS quality control: reference datasets, quality-marker panels, and the QC metric catalogue | — |
-| [abp_studio](https://github.com/anndata-omics-bridge/abp_studio) | Fixture manager and corpus runner that drives the APB CLI over real vendor files | [docs](https://anndata-omics-bridge.github.io/abp_studio/) |
+| [apb-studio](https://github.com/anndata-omics-bridge/apb-studio) | Fixture manager and corpus runner that drives the APB CLI over real vendor files | [docs](https://anndata-omics-bridge.github.io/apb-studio/) |
 
 ## Infrastructure packages
 
